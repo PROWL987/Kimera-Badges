@@ -305,7 +305,7 @@
       "imageURL": "https://raw.githubusercontent.com/PROWL987/Kimera-Badges/main/Image/WEBMuxLogo.png",
       "isEnabled": true,
       "name": "WEBMux",
-      "pattern": "(?i)\\bweb(?:[-_. ]?dl)?[-_. ]?mux\\b",
+      "pattern": "(?i)web[-_. ]*(?:dl[-_. ]*)?mux",
       "tagColor": "#00000000",
       "tagStyle": "filled and bordered",
       "textColor": "#00000000",
