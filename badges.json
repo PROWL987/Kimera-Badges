@@ -279,7 +279,7 @@
       "imageURL": "https://raw.githubusercontent.com/PROWL987/Kimera-Badges/main/Image/RemuxLogo.png",
       "isEnabled": true,
       "name": "Remux",
-      "pattern": "(?i)\\bremux\\b",
+      "pattern": "(?i)\b(?:bd|uhd)?remux\b",
       "tagColor": "#00000000",
       "tagStyle": "filled and bordered",
       "textColor": "#00000000",
