@@ -182,7 +182,7 @@
       "type": "filter"
     },
     {
-      "borderColor": "#FFFFFF",
+      "borderColor": "#00000000",
       "groupId": "gv",
       "id": "a-dv",
       "imageURL": "https://raw.githubusercontent.com/PROWL987/Kimera-Badges/main/Image/dolby_visionLogo.png",
@@ -190,7 +190,7 @@
       "name": "DV",
       "pattern": "(?i)\\b(?:dv|dovi|dolby[\\s._-]?vision)\\b",
       "tagColor": "#00000000",
-      "tagStyle": "filled",
+      "tagStyle": "filled and bordered",
       "textColor": "#00000000",
       "type": "filter"
     },
