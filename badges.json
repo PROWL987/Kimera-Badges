@@ -502,7 +502,7 @@
       "name": "Atmos",
       "pattern": "(?i)\\batmos\\b",
       "tagColor": "#00000000",
-      "tagStyle": "filled and bordered",
+      "tagStyle": "filled",
       "textColor": "#00000000",
       "type": "filter"
     },
