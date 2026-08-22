@@ -182,6 +182,19 @@
       "type": "filter"
     },
     {
+      "borderColor": "#FFFFFF",
+      "groupId": "gv",
+      "id": "a-dv",
+      "imageURL": "https://raw.githubusercontent.com/PROWL987/Kimera-Badges/main/Image/dolby_visionLogo.png",
+      "isEnabled": true,
+      "name": "DV",
+      "pattern": "(?i)\\b(?:dv|dovi|dolby[\\s._-]?vision)\\b",
+      "tagColor": "#00000000",
+      "tagStyle": "filled and bordered",
+      "textColor": "#00000000",
+      "type": "filter"
+    },
+    {
       "borderColor": "#00000000",
       "groupId": "gv",
       "id": "v-hdr10p",
@@ -215,19 +228,6 @@
       "isEnabled": true,
       "name": "HDR",
       "pattern": "(?i)^(?=.*\\bhdr\\b)(?!.*\\bhdr[\\s._-]?10)",
-      "tagColor": "#00000000",
-      "tagStyle": "filled and bordered",
-      "textColor": "#00000000",
-      "type": "filter"
-    },
-    {
-      "borderColor": "#FFFFFF",
-      "groupId": "gv",
-      "id": "a-dv",
-      "imageURL": "https://raw.githubusercontent.com/PROWL987/Kimera-Badges/main/Image/dolby_visionLogo.png",
-      "isEnabled": true,
-      "name": "DV",
-      "pattern": "(?i)\\b(?:dv|dovi|dolby[\\s._-]?vision)\\b",
       "tagColor": "#00000000",
       "tagStyle": "filled and bordered",
       "textColor": "#00000000",
