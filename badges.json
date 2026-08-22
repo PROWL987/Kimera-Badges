@@ -190,7 +190,7 @@
       "name": "DV",
       "pattern": "(?i)\\b(?:dv|dovi|dolby[\\s._-]?vision)\\b",
       "tagColor": "#00000000",
-      "tagStyle": "filled and bordered",
+      "tagStyle": "filled",
       "textColor": "#00000000",
       "type": "filter"
     },
