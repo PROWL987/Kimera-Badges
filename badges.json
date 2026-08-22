@@ -227,7 +227,7 @@
       "imageURL": "https://raw.githubusercontent.com/PROWL987/Kimera-Badges/main/Image/HdrLogo.png",
       "isEnabled": true,
       "name": "HDR",
-      "pattern": "(?i)^(?=.*\bhdr\b)(?!.*\bhdr[\s._-]?10)(?!.*\b(?:dv|dovi|dolby[\s._-]?vision)\b)",
+      "pattern": "(?i)^(?=.*\\bhdr\\b)(?!.*\\bhdr[\\s._-]?10)(?!.*\\b(?:dv|dovi|dolby[\\s._-]?vision)\\b)",
       "tagColor": "#00000000",
       "tagStyle": "filled and bordered",
       "textColor": "#00000000",
