@@ -182,7 +182,7 @@
       "type": "filter"
     },
     {
-      "borderColor": "#FFFFFF",
+      "borderColor": "#000000",
       "groupId": "gs",
       "id": "s-itunes",
       "imageURL": "https://raw.githubusercontent.com/PROWL987/Kimera-Badges/main/Image/ItunesLogo.svg",
@@ -190,7 +190,7 @@
       "isEnabled": true,
       "name": "ITUNES",
       "pattern": "(?i)(?:\\bitunes\\b|(?<![A-Za-z0-9])(?-i:iT)(?![A-Za-z0-9]))",
-      "tagColor": "#EA4CC0",
+      "tagColor": "#FFFFFF",
       "tagStyle": "filled",
       "textColor": "#FFFFFF",
       "type": "filter"
