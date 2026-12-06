@@ -204,7 +204,7 @@
       "isEnabled": true,
       "name": "BRAVIA CORE",
       "pattern": "(?i)\\b(?:bcore|bravia[\\s._-]?core|sony[\\s._-]?pictures[\\s._-]?core)\\b",
-      "tagColor": "#1F1F3D",
+      "tagColor": "#8813BC",
       "tagStyle": "filled",
       "textColor": "#FFFFFF",
       "type": "filter"
