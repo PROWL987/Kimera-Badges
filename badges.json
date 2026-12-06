@@ -192,7 +192,7 @@
       "pattern": "(?i)(?:\\bitunes\\b|(?<![A-Za-z0-9])(?-i:iT)(?![A-Za-z0-9]))",
       "tagColor": "#FFFFFF",
       "tagStyle": "filled",
-      "textColor": "#FFFFFF",
+      "textColor": "#000000",
       "type": "filter"
     },
     {
